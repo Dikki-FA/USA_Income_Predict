@@ -1,0 +1,44 @@
+/* ====== GLOBAL APP ====== */
+.stApp {
+    background-color: #0e1117;
+    color: #FFFFFF;
+}
+
+/* ====== TITLES ====== */
+h1, h2, h3, h4 {
+    color: #E3F2FD !important;
+}
+
+/* ====== LABEL FIX ====== */
+label, .stSelectbox label, .stNumberInput label {
+    color: #E0E0E0 !important;
+    font-weight: 600;
+}
+
+/* Dropdown items */
+.css-1n76uvr, .css-1wa3eu0-placeholder {
+    color: white !important;
+}
+
+/* ====== BUTTON ====== */
+.stButton > button {
+    color: #ffffff !important;
+    width: 100% !important; 
+    max-width: 400px;       
+    margin: auto;           
+    display: block;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ff00cc, #3333ff) !important;
+    border: none;
+    border-radius: 10px;
+    padding: 0.7rem 1.2rem;
+}
+
+
+.stButton > button:hover {
+    background-color: #448AFF;
+}
+
+.stButton > button span {
+    color: #ffffff !important;
+}
